@@ -1,5 +1,7 @@
 # SpendWise — AI-Powered Expense Tracker
 
+[![SpendWise CI](https://github.com/Jadhav18sanika/spendwise-expense-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/Jadhav18sanika/spendwise-expense-tracker/actions/workflows/ci.yml)
+
 SpendWise is a full-stack, AI-powered expense tracker built to practice and demonstrate backend engineering, microservices, AI agents, and containerization—running 100% locally with Docker Compose.
 
 ## Architecture
